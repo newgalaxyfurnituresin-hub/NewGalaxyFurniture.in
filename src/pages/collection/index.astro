@@ -57,8 +57,12 @@ const snapshot = getAnalyticsSnapshot();
 
 const count = products.length;
 const stockedCategories = new Set(products.map((product) => product.category));
-const availableLinks = CATEGORY_NAV.filter((link) => stockedCategories.has(link.href.split('/').at(-1) ?? ''));
-const enquiryLinks = CATEGORY_NAV.filter((link) => !stockedCategories.has(link.href.split('/').at(-1) ?? ''));
+const availableLinks = CATEGORY_NAV.filter((link) =>
+  stockedCategories.has(link.href.split('/').at(-1) ?? ''),
+);
+const enquiryLinks = CATEGORY_NAV.filter(
+  (link) => !stockedCategories.has(link.href.split('/').at(-1) ?? ''),
+);
 
 /**
  * The one preloaded image: the first card's photograph, which is this listing's largest contentful
@@ -143,7 +147,9 @@ const meta = pageMeta(Astro, {
             <summary>Explore more furniture by enquiry</summary>
             <ul class="ngf-cathero-chips">
               {enquiryLinks.map((link) => (
-                <li><a class="ngf-cathero-chip" href={link.href}>{link.label}</a></li>
+                <li>
+                  <a class="ngf-cathero-chip" href={link.href}>{link.label}</a>
+                </li>
               ))}
             </ul>
           </details>
