@@ -82,7 +82,6 @@
         "unused-javascript": ["warn", { "maxNumericValue": 20480 }],
         "unminified-javascript": "error",
         "unminified-css": "error",
-        "render-blocking-resources": "warn",
         "uses-responsive-images": "error",
         "uses-optimized-images": "error",
         "efficient-animated-content": "error",

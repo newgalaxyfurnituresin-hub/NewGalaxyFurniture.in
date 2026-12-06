@@ -56,6 +56,13 @@ const indexUrl = await getSearchIndexUrl();
 const snapshot = getAnalyticsSnapshot();
 
 const count = products.length;
+const stockedCategories = new Set(products.map((product) => product.category));
+const categoryLinks = CATEGORY_NAV.map((link) => ({
+  ...link,
+  stocked: stockedCategories.has(link.href.split('/').at(-1) ?? ''),
+}));
+const availableLinks = categoryLinks.filter((link) => link.stocked);
+const enquiryLinks = categoryLinks.filter((link) => !link.stocked);
 
 /**
  * The one preloaded image: the first card's photograph, which is this listing's largest contentful
@@ -94,8 +101,7 @@ const meta = pageMeta(Astro, {
         <p class="ngf-cathero-eyebrow">The full catalogue</p>
         <h1>Collection</h1>
         <p class="ngf-catalogue-intro">
-          Every piece we currently make, in one place. Filter by what matters for your room, then
-          enquire on WhatsApp or by phone.
+          Browse the pieces available online, or ask us about furniture for your space.
         </p>
         <p class="ngf-catalogue-count">
           {count === 1 ? '1 product' : `${count} products`}
@@ -115,7 +121,6 @@ const meta = pageMeta(Astro, {
         <span class="ngf-cathero-glyph">
           <AnimatedFurnitureLine strokeWidth={1} trigger="none" />
         </span>
-        <span class="ngf-cathero-rule"></span>
       </div>
 
       {
@@ -127,10 +132,10 @@ const meta = pageMeta(Astro, {
       */
       }
       <nav class="ngf-cathero-nav" aria-label="Browse by category">
-        <p class="ngf-cathero-nav-label">Browse by category</p>
+        <p class="ngf-cathero-nav-label">Browse published pieces</p>
         <ul class="ngf-cathero-chips">
           {
-            CATEGORY_NAV.map((link) => (
+            availableLinks.map((link) => (
               <li>
                 <a class="ngf-cathero-chip" href={link.href}>
                   {link.label}
@@ -139,6 +144,22 @@ const meta = pageMeta(Astro, {
             ))
           }
         </ul>
+        {
+          enquiryLinks.length > 0 && (
+            <details class="ngf-cathero-more">
+              <summary>Explore more furniture by enquiry</summary>
+              <ul class="ngf-cathero-chips">
+                {enquiryLinks.map((link) => (
+                  <li>
+                    <a class="ngf-cathero-chip" href={link.href}>
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )
+        }
       </nav>
     </div>
 
