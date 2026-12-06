@@ -1,197 +1,246 @@
 {
   "sections": [
     {
-      "key": "hero",
+      "awaitingCopy": false,
+      "ctaHref": "/collection",
+      "ctaLabel": "Explore the collection",
       "enabled": true,
       "eyebrow": "Manufacturer & showroom",
-      "tagline": "Furniture made\nfor beautiful living",
+      "key": "hero",
       "subheading": "Sofas, beds, dining and storage from our own workshop. See them in the showroom, or tell us what you need made.",
-      "ctaLabel": "Explore the collection",
-      "ctaHref": "/collection",
-      "awaitingCopy": false
+      "tagline": "Furniture made for beautiful living"
     },
     {
-      "key": "shopByCategory",
+      "awaitingCopy": false,
       "enabled": true,
       "eyebrow": "Find what fits you",
       "heading": "Shop by Category",
-      "awaitingCopy": false
+      "key": "shopByCategory"
     },
     {
-      "key": "featuredProducts",
+      "awaitingCopy": false,
       "enabled": true,
       "eyebrow": "Selected",
       "heading": "Featured",
-      "awaitingCopy": false
+      "key": "featuredProducts"
     },
     {
-      "key": "newArrivals",
+      "awaitingCopy": false,
       "enabled": true,
       "eyebrow": "Just in",
       "heading": "New arrivals",
-      "awaitingCopy": false
+      "key": "newArrivals"
     },
     {
-      "key": "bestSellers",
+      "awaitingCopy": false,
       "enabled": true,
       "eyebrow": "Popular",
       "heading": "Best sellers",
-      "subheading": "Curated by us — the site records no online transactions.",
-      "awaitingCopy": false
+      "key": "bestSellers",
+      "subheading": "Curated by us — the site records no online transactions."
     },
     {
-      "key": "trending",
+      "awaitingCopy": false,
       "enabled": true,
       "eyebrow": "Moving now",
       "heading": "Trending",
-      "awaitingCopy": false
+      "key": "trending"
     },
     {
-      "key": "craftsmanship",
+      "awaitingCopy": false,
+      "body": "We would rather show you the work than describe it. Ask about any piece — the timber, the joinery, the finish — and we will tell you exactly how it is put together before you commit to it.\n\nSend a photograph of something you like and we will tell you honestly what we can match and what we cannot.",
       "enabled": true,
       "eyebrow": "How we work",
-      "heading": "Craftsmanship you can ask about",
-      "body": "We would rather show you the work than describe it. Ask about any piece — the timber, the joinery, the finish — and we will tell you exactly how it is put together before you commit to it.\n\nSend a photograph of something you like and we will tell you honestly what we can match and what we cannot.",
-      "image": {
-        "base": "/brand/home-craft",
-        "width": 1536,
-        "height": 1024,
-        "widths": [768, 1200],
-        "alt": "A craftsman's hands running a hand plane along a timber board, a curl of shaving lifting from the blade in a sunlit workshop.",
-        "caption": "Details make better homes"
-      },
       "features": [
-        { "icon": "shield", "label": "Honest guidance", "detail": "No false promises" },
-        { "icon": "tools", "label": "Skilled craftsmen", "detail": "Years of experience" },
-        { "icon": "leaf", "label": "Quality materials", "detail": "Built to last" }
-      ],
-      "awaitingCopy": false
-    },
-    {
-      "key": "directManufacturer",
-      "enabled": true,
-      "eyebrow": "Buy direct",
-      "heading": "Direct from the manufacturer",
-      "body": "You are dealing with the people who build the furniture rather than a reseller. Ask for a change to a size, a timber or a finish and the answer comes back from the workshop instead of from a catalogue.\n\nTell us the budget you have in mind and we will tell you what is realistic within it.",
-      "image": {
-        "base": "/brand/home-manufacturer",
-        "width": 1672,
-        "height": 941,
-        "widths": [768, 1200],
-        "alt": "The New Galaxy Furniture workshop floor — craftsmen at workbenches beneath the words \"Furniture that feels like home\".",
-        "caption": "Furniture that feels like home"
-      },
-      "features": [
-        { "icon": "factory", "label": "No middlemen", "detail": "Better value" },
-        { "icon": "timber", "label": "Real materials", "detail": "Solid wood. No shortcuts" },
         {
-          "icon": "rupee",
-          "label": "Transparent pricing",
-          "detail": "What you see is what you get"
+          "detail": "No false promises",
+          "icon": "shield",
+          "label": "Honest guidance"
+        },
+        {
+          "detail": "Years of experience",
+          "icon": "tools",
+          "label": "Skilled craftsmen"
+        },
+        {
+          "detail": "Built to last",
+          "icon": "leaf",
+          "label": "Quality materials"
         }
       ],
-      "awaitingCopy": false
+      "heading": "Craftsmanship you can ask about",
+      "image": {
+        "alt": "A craftsman's hands running a hand plane along a timber board, a curl of shaving lifting from the blade in a sunlit workshop.",
+        "base": "/brand/home-craft",
+        "caption": "Details make better homes",
+        "height": 1024,
+        "width": 1536,
+        "widths": [
+          768,
+          1200
+        ]
+      },
+      "key": "craftsmanship"
     },
     {
-      "key": "customFurniture",
+      "awaitingCopy": false,
+      "body": "You are dealing with the people who build the furniture rather than a reseller. Ask for a change to a size, a timber or a finish and the answer comes back from the workshop instead of from a catalogue.\n\nTell us the budget you have in mind and we will tell you what is realistic within it.",
+      "enabled": true,
+      "eyebrow": "Buy direct",
+      "features": [
+        {
+          "detail": "Better value",
+          "icon": "factory",
+          "label": "No middlemen"
+        },
+        {
+          "detail": "Solid wood. No shortcuts",
+          "icon": "timber",
+          "label": "Real materials"
+        },
+        {
+          "detail": "What you see is what you get",
+          "icon": "rupee",
+          "label": "Transparent pricing"
+        }
+      ],
+      "heading": "Direct from the manufacturer",
+      "image": {
+        "alt": "The New Galaxy Furniture workshop floor — craftsmen at workbenches beneath the words \"Furniture that feels like home\".",
+        "base": "/brand/home-manufacturer",
+        "caption": "Furniture that feels like home",
+        "height": 941,
+        "width": 1672,
+        "widths": [
+          768,
+          1200
+        ]
+      },
+      "key": "directManufacturer"
+    },
+    {
+      "awaitingCopy": false,
+      "body": "Send a measurement, a photograph or a rough sketch on WhatsApp. We will come back to you with what is possible, what it will cost and how long it will take — before anything is started.\n\nSize, timber, finish and upholstery are all yours to choose.",
+      "ctaHref": "/custom-furniture",
+      "ctaLabel": "Start a custom enquiry",
       "enabled": true,
       "eyebrow": "Made to order",
       "heading": "Built to your measurements",
-      "body": "Send a measurement, a photograph or a rough sketch on WhatsApp. We will come back to you with what is possible, what it will cost and how long it will take — before anything is started.\n\nSize, timber, finish and upholstery are all yours to choose.",
-      "ctaLabel": "Start a custom enquiry",
-      "ctaHref": "/custom-furniture",
       "image": {
-        "base": "/brand/home-custom",
-        "width": 1672,
-        "height": 941,
-        "widths": [768, 1200],
         "alt": "A custom walnut dining table set with upholstered chairs, styled with plants and pendant lights in a sunlit room.",
-        "caption": "Your space\nYour furniture"
+        "base": "/brand/home-custom",
+        "caption": "Your space\nYour furniture",
+        "height": 941,
+        "width": 1672,
+        "widths": [
+          768,
+          1200
+        ]
       },
+      "key": "customFurniture",
       "secondaryImage": {
-        "base": "/brand/home-custom-detail",
-        "width": 1122,
-        "height": 1402,
-        "widths": [480, 768, 1040],
         "alt": "A close view of a curved walnut chair back cradling a bouclé cushion.",
-        "caption": "A better fit for a better tomorrow"
-      },
-      "awaitingCopy": false
+        "base": "/brand/home-custom-detail",
+        "caption": "A better fit for a better tomorrow",
+        "height": 1402,
+        "width": 1122,
+        "widths": [
+          480,
+          768,
+          1040
+        ]
+      }
     },
     {
-      "key": "workshopStory",
+      "awaitingCopy": false,
+      "body": "Seeing a piece in person tells you more than any photograph — the weight of it, the grain, how a seat actually feels. Come and sit on it.\n\nMessage us before you visit and we will make sure the pieces you want to see are out on the floor.",
+      "ctaHref": "https://maps.app.goo.gl/AwFa4wPaSpi4wSmC9",
+      "ctaLabel": "Plan a visit",
       "enabled": true,
       "eyebrow": "Visit us",
       "heading": "Showroom & workshop",
-      "body": "Seeing a piece in person tells you more than any photograph — the weight of it, the grain, how a seat actually feels. Come and sit on it.\n\nMessage us before you visit and we will make sure the pieces you want to see are out on the floor.",
-      "ctaLabel": "Plan a visit",
-      "ctaHref": "https://maps.app.goo.gl/AwFa4wPaSpi4wSmC9",
       "image": {
-        "base": "/brand/home-showroom",
-        "width": 1670,
-        "height": 941,
-        "widths": [768, 1200],
         "alt": "A living-room showroom setting — a large beige sofa, round walnut coffee table and plants beneath the words \"Spaces people love\".",
-        "caption": "Spaces people love"
-      },
-      "secondaryImage": {
-        "base": "/brand/home-showroom-a",
+        "base": "/brand/home-showroom",
+        "caption": "Spaces people love",
+        "height": 941,
         "width": 1670,
+        "widths": [
+          768,
+          1200
+        ]
+      },
+      "key": "workshopStory",
+      "secondaryImage": {
+        "alt": "A walnut sideboard styled with a table lamp, books and trailing plants in warm evening light.",
+        "base": "/brand/home-showroom-a",
         "height": 942,
-        "widths": [480, 768, 1040, 1440],
-        "alt": "A walnut sideboard styled with a table lamp, books and trailing plants in warm evening light."
+        "width": 1670,
+        "widths": [
+          480,
+          768,
+          1040,
+          1440
+        ]
       },
       "tertiaryImage": {
+        "alt": "A round walnut side table beside an upholstered armchair, styled with a potted plant in warm daylight.",
         "base": "/brand/home-showroom-b",
-        "width": 1670,
         "height": 942,
-        "widths": [480, 768, 1040],
-        "alt": "A round walnut side table beside an upholstered armchair, styled with a potted plant in warm daylight."
-      },
-      "awaitingCopy": false
+        "width": 1670,
+        "widths": [
+          480,
+          768,
+          1040
+        ]
+      }
     },
     {
-      "key": "customerReviews",
+      "awaitingCopy": false,
       "enabled": true,
       "eyebrow": "In their words",
       "heading": "Customer reviews",
       "image": {
+        "alt": "An upholstered armchair with a curved walnut frame in warm daylight.",
         "base": "/brand/home-reviews",
-        "width": 651,
         "height": 1402,
-        "widths": [480, 768, 1040],
-        "alt": "An upholstered armchair with a curved walnut frame in warm daylight."
+        "width": 651,
+        "widths": [
+          480,
+          768,
+          1040
+        ]
       },
-      "awaitingCopy": false
+      "key": "customerReviews"
     },
     {
-      "key": "gallery",
+      "awaitingCopy": false,
       "enabled": true,
       "eyebrow": "Our work",
       "heading": "Gallery",
-      "awaitingCopy": false
+      "key": "gallery"
     },
     {
-      "key": "whatsappCta",
+      "awaitingCopy": false,
+      "ctaLabel": "Message on WhatsApp",
       "enabled": true,
       "eyebrow": "Talk to us",
       "heading": "Order or enquire on WhatsApp",
-      "subheading": "Send a photograph, a measurement, or just a question. Either number reaches us.",
-      "ctaLabel": "Message on WhatsApp",
-      "awaitingCopy": false
+      "key": "whatsappCta",
+      "subheading": "Send a photograph, a measurement, or just a question. Either number reaches us."
     },
     {
-      "key": "contactLocation",
+      "awaitingCopy": false,
+      "body": "Call or message either number and you will reach us directly. If you would rather we came back to you, send what you need and we will reply with options.",
       "enabled": true,
       "eyebrow": "Find us",
       "heading": "Contact",
-      "body": "Call or message either number and you will reach us directly. If you would rather we came back to you, send what you need and we will reply with options.",
-      "awaitingCopy": false
+      "key": "contactLocation"
     },
     {
-      "key": "footer",
+      "awaitingCopy": false,
       "enabled": true,
-      "awaitingCopy": false
+      "key": "footer"
     }
   ]
 }
