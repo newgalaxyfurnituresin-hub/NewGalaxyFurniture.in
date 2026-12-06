@@ -97,12 +97,19 @@ jobs:
           for (const name of fs.readdirSync('.lighthouseci')) {
             if (!name.endsWith('.report.json')) continue;
             const report = JSON.parse(fs.readFileSync(`.lighthouseci/${name}`, 'utf8'));
-            if (!report.finalUrl?.includes('/about/')) continue;
-            const items = report.audits['color-contrast']?.details?.items ?? [];
+            const about = report.finalUrl?.includes('/about/');
+            const home = report.finalUrl?.endsWith('/index.html') && !report.finalUrl?.includes('/collection/');
+            if (!about && !home) continue;
+            const audit = about ? 'color-contrast' : 'uses-responsive-images';
+            const items = report.audits[audit]?.details?.items ?? [];
             for (const item of items) {
               console.log(JSON.stringify({
+                audit,
                 selector: item.node?.selector,
                 snippet: item.node?.snippet,
+                url: item.url,
+                totalBytes: item.totalBytes,
+                wastedBytes: item.wastedBytes,
                 contrastRatio: item.contrastRatio,
                 expectedContrastRatio: item.expectedContrastRatio,
               }));
