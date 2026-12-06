@@ -1498,6 +1498,17 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
   max-width: 320px;
 }
 
+/* The collection index is a doorway to products, so its ornament stays compact. */
+.ngf-cathero-index .ngf-cathero-panel {
+  max-width: 23rem;
+  aspect-ratio: 3 / 2;
+  padding: 1rem;
+}
+
+.ngf-cathero-index .ngf-cathero-glyph {
+  max-width: 12rem;
+}
+
 /*
  * A thin dimension rule beneath the drawing: a hairline with a tick at each end, the technical
  * treatment the brief asks for, drawn in CSS only. Scaled out from centre on reveal via `transform`
@@ -1563,6 +1574,18 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
   font-size: var(--text-small);
   letter-spacing: 0.16em;
   text-transform: uppercase;
+}
+
+.ngf-cathero-more summary {
+  width: fit-content;
+  min-height: 44px;
+  padding-block: 0.7rem;
+  color: var(--color-walnut);
+  cursor: pointer;
+}
+
+.ngf-cathero-more .ngf-cathero-chips {
+  padding-top: 0.5rem;
 }
 
 .ngf-cathero-chips {
