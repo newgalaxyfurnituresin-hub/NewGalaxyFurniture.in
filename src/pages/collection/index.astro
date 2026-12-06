@@ -57,12 +57,12 @@ const snapshot = getAnalyticsSnapshot();
 
 const count = products.length;
 const stockedCategories = new Set(products.map((product) => product.category));
-const availableLinks = CATEGORY_NAV.filter((link) =>
-  stockedCategories.has(link.href.split('/').at(-1) ?? ''),
-);
-const enquiryLinks = CATEGORY_NAV.filter(
-  (link) => !stockedCategories.has(link.href.split('/').at(-1) ?? ''),
-);
+const categoryLinks = CATEGORY_NAV.map((link) => ({
+  ...link,
+  stocked: stockedCategories.has(link.href.split('/').at(-1) ?? ''),
+}));
+const availableLinks = categoryLinks.filter((link) => link.stocked);
+const enquiryLinks = categoryLinks.filter((link) => !link.stocked);
 
 /**
  * The one preloaded image: the first card's photograph, which is this listing's largest contentful
@@ -118,7 +118,9 @@ const meta = pageMeta(Astro, {
       */
       }
       <div class="ngf-cathero-panel ngf-cathero-panel-wide" aria-hidden="true">
-        <span class="ngf-cathero-glyph"><AnimatedFurnitureLine strokeWidth={1} trigger="none" /></span>
+        <span class="ngf-cathero-glyph">
+          <AnimatedFurnitureLine strokeWidth={1} trigger="none" />
+        </span>
       </div>
 
       {
@@ -142,18 +144,22 @@ const meta = pageMeta(Astro, {
             ))
           }
         </ul>
-        {enquiryLinks.length > 0 && (
-          <details class="ngf-cathero-more">
-            <summary>Explore more furniture by enquiry</summary>
-            <ul class="ngf-cathero-chips">
-              {enquiryLinks.map((link) => (
-                <li>
-                  <a class="ngf-cathero-chip" href={link.href}>{link.label}</a>
-                </li>
-              ))}
-            </ul>
-          </details>
-        )}
+        {
+          enquiryLinks.length > 0 && (
+            <details class="ngf-cathero-more">
+              <summary>Explore more furniture by enquiry</summary>
+              <ul class="ngf-cathero-chips">
+                {enquiryLinks.map((link) => (
+                  <li>
+                    <a class="ngf-cathero-chip" href={link.href}>
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )
+        }
       </nav>
     </div>
 
