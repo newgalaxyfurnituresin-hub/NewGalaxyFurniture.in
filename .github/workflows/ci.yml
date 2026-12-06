@@ -47,6 +47,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Show collection formatting
+        run: |
+          npx prettier --write src/pages/collection/index.astro
+          git diff -- src/pages/collection/index.astro
+
       # 2. content schema gate — a malformed content file fails before anything else
       - name: Validate content
         run: npm run validate:content
