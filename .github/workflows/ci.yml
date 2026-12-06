@@ -88,6 +88,28 @@ jobs:
         env:
           LHCI_BUILD_CONTEXT__CURRENT_BRANCH: ${{ github.head_ref || github.ref_name }}
 
+      - name: Show failing contrast elements
+        if: failure()
+        run: |
+          node - <<'NODE'
+          const fs = require('node:fs');
+          if (!fs.existsSync('.lighthouseci')) process.exit(0);
+          for (const name of fs.readdirSync('.lighthouseci')) {
+            if (!name.endsWith('.report.json')) continue;
+            const report = JSON.parse(fs.readFileSync(`.lighthouseci/${name}`, 'utf8'));
+            if (!report.finalUrl?.includes('/about/')) continue;
+            const items = report.audits['color-contrast']?.details?.items ?? [];
+            for (const item of items) {
+              console.log(JSON.stringify({
+                selector: item.node?.selector,
+                snippet: item.node?.snippet,
+                contrastRatio: item.contrastRatio,
+                expectedContrastRatio: item.expectedContrastRatio,
+              }));
+            }
+          }
+          NODE
+
       - name: Upload Lighthouse reports
         if: always()
         uses: actions/upload-artifact@v4
