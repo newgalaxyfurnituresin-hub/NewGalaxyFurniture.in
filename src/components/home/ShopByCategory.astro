@@ -61,6 +61,7 @@ const tiles = REFERENCE_TILES.filter((tile) => published.has(tile.slug)).map((ti
   ...tile,
   href: `/collection/${tile.slug}`,
   img320: `/categories/${tile.slug}/card-320.webp`,
+  img384: `/categories/${tile.slug}/card-384.webp`,
   img480: `/categories/${tile.slug}/card-480.webp`,
   img768: `/categories/${tile.slug}/card-768.webp`,
 }));
@@ -71,6 +72,7 @@ if (published.has('mattresses'))
     subtitle: 'Find your kind of comfort',
     href: '/collection/mattresses',
     img320: '/brand/mattress-inspiration-320.webp',
+    img384: '/brand/mattress-inspiration-384.webp',
     img480: '/brand/mattress-inspiration-480.webp',
     img768: '/brand/mattress-inspiration-768.webp',
   });
@@ -80,6 +82,7 @@ tiles.push({
   subtitle: 'Give a favourite a fresh start',
   href: '/sofa-repair',
   img320: '/brand/about-showroom-320.webp',
+  img384: '/brand/about-showroom-384.webp',
   img480: '/brand/about-showroom-480.webp',
   img768: '/brand/about-showroom-768.webp',
 });
@@ -127,7 +130,7 @@ tiles.push({
                 <img
                   class="ngf-category-photo"
                   src={tile.img320}
-                  srcset={`${tile.img320} 320w, ${tile.img480} 480w, ${tile.img768} 768w`}
+                  srcset={`${tile.img320} 320w, ${tile.img384} 384w, ${tile.img480} 480w, ${tile.img768} 768w`}
                   sizes="(min-width: 1024px) 24vw, (min-width: 640px) 31vw, 45vw"
                   width={768}
                   height={512}
