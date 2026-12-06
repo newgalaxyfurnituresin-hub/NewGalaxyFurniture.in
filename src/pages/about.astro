@@ -633,6 +633,13 @@ const meta = pageMeta(Astro, {
     line-height: 1.7;
   }
 
+  /* Keep the copy readable at phone widths where it spans the entire photo. */
+  @media (max-width: 720px) {
+    .ngf-about-story-overlay {
+      background: rgb(250 248 244 / 0.96);
+    }
+  }
+
   /* About hero: photo beside the copy, with feature badges -------------------
    *
    * Reuses the shared `.ngf-cathero` two-column grid but swaps the drawing-board panel for the
