@@ -67,9 +67,13 @@ test('the full page inventory lays out with no overflow, no clipping and nothing
   page,
 }) => {
   const problems: string[] = [];
+  // The entrance animation intentionally scales unrevealed card photos inside their frames.
+  // Measure the settled layout with reduced motion; motion has its own dedicated suite.
+  await page.emulateMedia({ reducedMotion: 'reduce' });
 
   for (const path of PUBLIC_PAGES) {
     await page.goto(path, { waitUntil: 'load' });
+    await page.mouse.move(0, 0);
 
     // 1. No horizontal overflow. A 1 px allowance absorbs sub-pixel rounding in the layout engine,
     // which is not a defect a visitor can perceive or scroll.
@@ -385,9 +389,8 @@ test('the admin sign-in page is usable at every width', async ({ page }) => {
     clientWidth: document.documentElement.clientWidth,
   }));
   expect(overflow.scrollWidth).toBeLessThanOrEqual(overflow.clientWidth + 1);
-  await expect(page.locator('#email')).toBeVisible();
-  await expect(page.locator('#password')).toBeVisible();
-  await expect(page.locator('#login-submit')).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Admin sign in' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Sign in with Cloudflare' })).toBeVisible();
 });
 
 test('a signed-out admin page redirects rather than rendering at any width', async ({ page }) => {

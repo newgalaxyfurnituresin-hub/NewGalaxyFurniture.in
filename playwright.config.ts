@@ -138,12 +138,16 @@ export default defineConfig({
    * absence of a database rather than the presence of a guard.
    */
   webServer: {
-    command: 'npm run build && netlify dev',
+    command: 'npm run e2e:prepare && npm run build && npm run e2e:serve',
     url: BASE_URL,
     reuseExistingServer: !isCI,
     timeout: 300_000,
     stdout: 'pipe',
     stderr: 'pipe',
-    env: { NGF_PRODUCTS_DIR: PRODUCTS_DIR },
+    env: {
+      NGF_PRODUCTS_DIR: PRODUCTS_DIR,
+      DEPLOY_TARGET: 'cloudflare',
+      PUBLIC_SITE_URL: 'https://newgalaxyfurniture.in',
+    },
   },
 });
