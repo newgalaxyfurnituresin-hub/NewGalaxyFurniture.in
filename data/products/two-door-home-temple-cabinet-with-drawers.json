@@ -258,7 +258,7 @@
   "price": 4000,
   "priceOnEnquiry": false,
   "primaryImage": "img_n5g4do3wrb",
-  "published": false,
+  "published": true,
   "relatedProductIds": [],
   "seoDescription": "Dark espresso-look home temple cabinet with two doors and drawers. Available in 2 ft, 3 ft and 4 ft sizes from ₹4,000. Enquire to order in Bengaluru.",
   "seoTitle": "Two-Door Home Temple Cabinet | New Galaxy Furniture",
@@ -266,11 +266,11 @@
   "size": "2 ft / 3 ft / 4 ft",
   "sku": "NGF-TEM-OKW5IL",
   "slug": "two-door-home-temple-cabinet-with-drawers",
-  "status": "DRAFT",
+  "status": "PUBLISHED",
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-12T19:34:46.251Z",
+  "updatedAt": "2026-12-12T19:35:58.078Z",
   "variants": [
     {
       "id": "var_2d365c7c8047",
