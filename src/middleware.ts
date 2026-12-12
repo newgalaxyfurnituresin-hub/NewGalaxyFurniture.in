@@ -57,10 +57,6 @@ import type { KeyValueStore } from '@/lib/runtime/types';
 
 const NOINDEX = 'noindex, nofollow';
 
-function isPreviewPath(pathname: string): boolean {
-  return pathname.startsWith('/admin/preview/');
-}
-
 /** Admin pages that must be reachable without a session. */
 function isPublicAdminPage(pathname: string): boolean {
   return pathname === LOGIN_PAGE_PATH || pathname === `${LOGIN_PAGE_PATH}/`;
@@ -156,7 +152,9 @@ async function handle(
 
   const response = await next();
   response.headers.set('x-robots-tag', NOINDEX);
-  if (isPreviewPath(pathname)) response.headers.set('cache-control', 'no-store');
+  // Admin HTML can contain a CSRF token and account-specific data. Never let a
+  // browser or intermediary reuse it after the operator signs out.
+  response.headers.set('cache-control', 'no-store');
   return response;
 }
 
