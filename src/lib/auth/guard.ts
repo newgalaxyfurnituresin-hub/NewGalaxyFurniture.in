@@ -83,8 +83,10 @@ export function checkOrigin(request: Request, expectedOrigin: string): boolean {
   if (SAFE_METHODS.has(request.method)) return true;
   const expected = originOf(expectedOrigin);
   if (expected === null) return false;
-  const origin = originOf(request.headers.get('origin'));
-  if (origin !== null) return origin === expected;
+  const originHeader = request.headers.get('origin');
+  // A malformed or opaque Origin is an explicit cross-site signal. Only fall
+  // back to Referer when Origin is absent, not when it is present but invalid.
+  if (originHeader !== null) return originOf(originHeader) === expected;
   const referer = originOf(request.headers.get('referer'));
   if (referer !== null) return referer === expected;
   return false;
