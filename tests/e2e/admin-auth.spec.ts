@@ -127,6 +127,12 @@ test.describe('route protection', () => {
     expect(response.headers()['x-robots-tag']).toBe('noindex, nofollow');
     expect([302, 303, 307]).toContain(response.status());
   });
+
+  test('the sign-in page is never cacheable', async ({ request }) => {
+    const response = await request.get('/admin/login');
+    expect(response.status()).toBe(200);
+    expect(response.headers()['cache-control']).toContain('no-store');
+  });
 });
 
 test.describe('a real session', () => {

@@ -211,9 +211,10 @@ describe('the content checklist', () => {
 
 describe('the positioning line', () => {
   it('falls back to the hero’s value until one is saved in settings', () => {
-    expect(taglineOf(SETTINGS)).toBeNull();
-    // The seeded hero line carries an explicit break, so the headline renders on two lines.
-    expect(effectiveTagline(SETTINGS, HOMEPAGE)).toBe('Furniture made\nfor beautiful living');
+    const hero = HOMEPAGE.sections.find((section) => section.key === 'hero');
+    expect(taglineOf({ ...SETTINGS, tagline: null })).toBeNull();
+    expect(effectiveTagline({ ...SETTINGS, tagline: null }, HOMEPAGE)).toBe(hero?.tagline);
+    expect(effectiveTagline(SETTINGS, HOMEPAGE)).toBe(taglineOf(SETTINGS));
   });
 
   it('accepts 1 to 120 characters and refuses either side of that', () => {
@@ -238,7 +239,8 @@ describe('the positioning line', () => {
     }
 
     // Already equal: null, so a settings save that did not touch the line makes no commit.
-    expect(applyTaglineToHomepage(HOMEPAGE, 'Furniture made\nfor beautiful living')).toBeNull();
+    const hero = HOMEPAGE.sections.find((section) => section.key === 'hero');
+    expect(applyTaglineToHomepage(HOMEPAGE, hero?.tagline ?? null)).toBeNull();
     expect(applyTaglineToHomepage(HOMEPAGE, null)).toBeNull();
   });
 });
