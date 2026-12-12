@@ -41,6 +41,31 @@
       "mime": "image/jpeg",
       "order": 0,
       "width": 7680
+    },
+    {
+      "alt": "Oakline Two-Door Shoe Cabinet with Open Shelves — photograph 2",
+      "altSource": "admin",
+      "derivativeFormats": [
+        "webp"
+      ],
+      "derivativeWidths": [
+        320,
+        480,
+        640,
+        960,
+        1280,
+        1600,
+        2000
+      ],
+      "derivativesReady": true,
+      "filename": "06_Doors_Open_8K.jpg",
+      "height": 5120,
+      "id": "img_2wdez0fh1p",
+      "key": "products/p_l3d3oompxt/img_2wdez0fh1p/original.jpg",
+      "lqip": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAACwBACdASoYABAAPqVCm0imI6KhMAgAwBSJagCdMoRwAkgPd6YAIZkR6yRodLSgAP6b2eEoZnmzTnpUUG4ktwE0pt6UfnND/Dy0cUG5s/ljs9cH0f37IaYWNLoyF1Av1FB9S36mMfTHDn6lE+mYjBPsBpQwchS5uf17EcAGie8rPv2PvCWeWTq106NMHxxR7niZ9Tn1h/K4g72ZmJImobH6sMZr1C3/nJ2CfF3UXRd+ptX9TGD2Z4V7KXPA69utlodxyOrSRKJz1HbU7lo5rpV+vEBcEwAA",
+      "mime": "image/jpeg",
+      "order": 1,
+      "width": 7680
     }
   ],
   "keywords": [
@@ -71,7 +96,7 @@
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-12T19:06:27.795Z",
+  "updatedAt": "2026-12-12T19:06:57.916Z",
   "variants": [
     {
       "id": "var_27255f1b2798",
