@@ -241,6 +241,31 @@
       "mime": "image/jpeg",
       "order": 8,
       "width": 2880
+    },
+    {
+      "alt": "Two-Door Shoe Cabinet with Open Shelves — photograph 10",
+      "altSource": "admin",
+      "derivativeFormats": [
+        "webp"
+      ],
+      "derivativeWidths": [
+        320,
+        480,
+        640,
+        960,
+        1280,
+        1600,
+        2000
+      ],
+      "derivativesReady": true,
+      "filename": "10_Styled_Front_Web.jpg",
+      "height": 2880,
+      "id": "img_y7q5f83n5u",
+      "key": "products/p_l3d3oompxt/img_y7q5f83n5u/original.jpg",
+      "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADwBACdASoYABIAPqVGnEkmJCKhMAgAwBSJQBOmZMApOgsdMJJODkRgptqjJRWe/gAA/rQIx2jqZ8rguYlNiLNwhz+J/gZckZ41VUCwTZ3Dsi5QNGiqHX72h7A4gYp66k0FrmXHcy3ZSpPcl+0L6d2Zhz52YOP3WmKuRmoeNA6bxf4A9Sf2dvhLL7m7JAHpYZy5nT7vHQQ65RWOHTOf9Et9jwERT50UDi8wcJhSJZ0U051KLqiwAkjDBeg+CAAA",
+      "mime": "image/jpeg",
+      "order": 9,
+      "width": 3840
     }
   ],
   "keywords": [
@@ -271,7 +296,7 @@
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-12T19:50:04.065Z",
+  "updatedAt": "2026-12-12T19:50:19.816Z",
   "variants": [
     {
       "id": "var_27255f1b2798",
