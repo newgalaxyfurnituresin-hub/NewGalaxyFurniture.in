@@ -275,7 +275,7 @@ export default function CatalogueControls({
               isNeutral(state) ? '' : ' for the current filters'
             }.`}
       </p>
-      {results !== null && results.length > 0 && (
+      {results !== null && cataloguePage(results, pageNumber).pageCount > 1 && (
         <nav aria-label="Product pages" className="flex flex-wrap items-center gap-3">
           <button
             type="button"
@@ -317,3 +317,4 @@ export default function CatalogueControls({
     </div>
   );
 }
+
