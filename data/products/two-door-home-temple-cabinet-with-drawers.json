@@ -66,6 +66,31 @@
       "mime": "image/jpeg",
       "order": 1,
       "width": 2560
+    },
+    {
+      "alt": "Two-Door Home Temple Cabinet with Drawers — photograph 3",
+      "altSource": "admin",
+      "derivativeFormats": [
+        "webp"
+      ],
+      "derivativeWidths": [
+        320,
+        480,
+        640,
+        960,
+        1280,
+        1600,
+        2000
+      ],
+      "derivativesReady": true,
+      "filename": "03_Top_GENERATED_Web.jpg",
+      "height": 3840,
+      "id": "img_cn3i5xy2ef",
+      "key": "products/p_4ntf86csmr/img_cn3i5xy2ef/original.jpg",
+      "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADQBACdASoQABgAPqVCm0kmI6KhMAgAwBSJQBOmUASzIvvvFO6SqSVcPkUiJHnsAAD+7/uSwmrdVtGyOPpbOfLqtjPIaoWyf8kOqDXaflVyEazKsG2kQmLSdF5MwZnS13JXKIzMRzB8H4/VVPI2varDVJfvNz6uUn/mb7aln/8ZFGv5VKtZuKBeTfvyfksX/M3zSKnA/P870hjTaDZjV5NRkajykGZkdOobqVC9BEjibUkCNqxMc+O2MT6IAAAA",
+      "mime": "image/jpeg",
+      "order": 2,
+      "width": 2560
     }
   ],
   "keywords": [
@@ -94,6 +119,6 @@
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-12T19:30:24.517Z",
+  "updatedAt": "2026-12-12T19:30:41.836Z",
   "variants": []
 }
