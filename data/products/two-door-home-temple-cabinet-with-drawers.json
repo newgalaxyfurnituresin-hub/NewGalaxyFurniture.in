@@ -216,6 +216,31 @@
       "mime": "image/jpeg",
       "order": 7,
       "width": 3840
+    },
+    {
+      "alt": "Two-Door Home Temple Cabinet with Drawers — photograph 9",
+      "altSource": "admin",
+      "derivativeFormats": [
+        "webp"
+      ],
+      "derivativeWidths": [
+        320,
+        480,
+        640,
+        960,
+        1280,
+        1600,
+        2000
+      ],
+      "derivativesReady": true,
+      "filename": "09_Door_Hinges_Closeup_GENERATED_Web.jpg",
+      "height": 3840,
+      "id": "img_d83gb6mw4q",
+      "key": "products/p_4ntf86csmr/img_d83gb6mw4q/original.jpg",
+      "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABQBACdASoQABgAPqVEnEkmI6KhMAgAwBSJQBOgNMmPCGlbwx3CWLXi46MAAP6cLUtgInvJP/Q/YCU4BZ3Om/lI8ZmQUJw+MtW+biWS8s6cEZUHOF2RYpTaKtlHTlOODyuv+iKLOEw1Y5z95nzU6bdDkqkMLdjr/cj/4a/yBq39ruRiVnow+FDEgz+/MKt5v4iHfGH4VHGqDQTXM6xiWMUWdpxWO1D8FhwobVlrkwkQsSXn+Z1eoT4uuhps8SAA",
+      "mime": "image/jpeg",
+      "order": 8,
+      "width": 2560
     }
   ],
   "keywords": [
@@ -244,6 +269,6 @@
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-12T19:32:05.638Z",
+  "updatedAt": "2026-12-12T19:32:22.363Z",
   "variants": []
 }
