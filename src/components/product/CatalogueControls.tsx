@@ -317,4 +317,3 @@ export default function CatalogueControls({
     </div>
   );
 }
-
