@@ -66,6 +66,31 @@
       "mime": "image/jpeg",
       "order": 1,
       "width": 7680
+    },
+    {
+      "alt": "Oakline Two-Door Shoe Cabinet with Open Shelves — photograph 3",
+      "altSource": "admin",
+      "derivativeFormats": [
+        "webp"
+      ],
+      "derivativeWidths": [
+        320,
+        480,
+        640,
+        960,
+        1280,
+        1600,
+        2000
+      ],
+      "derivativesReady": true,
+      "filename": "07_Handle_Lock_Closeup_8K.jpg",
+      "height": 7680,
+      "id": "img_l3whu0rq25",
+      "key": "products/p_l3d3oompxt/img_l3whu0rq25/original.jpg",
+      "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoQABgAPqVCm0imI6KhMAgAwBSJbACxGoAARf7184EphRgAAP7Tm0Eb3cjF2amffg7YJlqKzD5MSpAttusCGXm7+T0Sl8f5/+6Jso5/YfFsUhuPnl13glhKgFaNyj+MOD/vuKme49VVFAsxxlJKAAAA",
+      "mime": "image/jpeg",
+      "order": 2,
+      "width": 5120
     }
   ],
   "keywords": [
@@ -96,7 +121,7 @@
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-12T19:06:57.916Z",
+  "updatedAt": "2026-12-12T19:07:18.916Z",
   "variants": [
     {
       "id": "var_27255f1b2798",
