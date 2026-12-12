@@ -16,7 +16,33 @@
   "discount": null,
   "featured": false,
   "id": "p_4ntf86csmr",
-  "images": [],
+  "images": [
+    {
+      "alt": "Two-Door Home Temple Cabinet with Drawers — photograph 1",
+      "altSource": "admin",
+      "derivativeFormats": [
+        "webp"
+      ],
+      "derivativeWidths": [
+        320,
+        480,
+        640,
+        960,
+        1280,
+        1600,
+        2000
+      ],
+      "derivativesReady": true,
+      "filename": "01_Front_Open_Enhanced_GENERATED_Web.jpg",
+      "height": 3840,
+      "id": "img_n5g4do3wrb",
+      "key": "products/p_4ntf86csmr/img_n5g4do3wrb/original.jpg",
+      "lqip": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAADwBACdASoQABgAPqVCnEkmI6KhMAgAwBSJQBOmUI7gOggdn0354q/jmc7CFQU1BpAA/vUy6EjTN2PAMEFgu9ilzXGMoxA6VVdxeV4ZBv2Tcxq+GzORIh9D4gLFzPC7HM+gM3eZWfgdqfnLod6Y3/o6yyu6929TVJPyriPx3jOKP1+czUtk69W6xcwEj89fnegM/44e+bg7n/XEF/xFV3gTXovhhRjI3yaiFiZ7b8p2N6WjzYuINSHkZKcVMmFTKITWQAAA",
+      "mime": "image/jpeg",
+      "order": 0,
+      "width": 2560
+    }
+  ],
   "keywords": [
     "home temple",
     "temple cabinet",
@@ -31,6 +57,7 @@
   "originalPrice": null,
   "price": null,
   "priceOnEnquiry": true,
+  "primaryImage": "img_n5g4do3wrb",
   "published": false,
   "relatedProductIds": [],
   "seoDescription": "Explore a dark espresso-look home temple with two doors, storage drawers and a stepped crown. Enquire with New Galaxy Furniture, Bengaluru, for price and details.",
@@ -42,6 +69,6 @@
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-12T19:28:45.035Z",
+  "updatedAt": "2026-12-12T19:30:06.863Z",
   "variants": []
 }
