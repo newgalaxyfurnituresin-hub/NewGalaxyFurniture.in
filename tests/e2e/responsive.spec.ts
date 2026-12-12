@@ -398,4 +398,3 @@ test('a signed-out admin page redirects rather than rendering at any width', asy
   expect(response).not.toBeNull();
   expect(new URL(page.url()).pathname).toBe('/admin/login');
 });
-
