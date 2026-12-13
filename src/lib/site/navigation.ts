@@ -65,6 +65,7 @@ export const HEADER_NAV: readonly NavEntry[] = [
     href: '/collection',
     items: [
       categoryLink('sofas', 'Sofas'),
+      categoryLink('sofa-beds', 'Sofa Beds'),
       categoryLink('beds', 'Beds'),
       categoryLink('mattresses', 'Mattresses'),
       { kind: 'link', label: 'Sofa Repair', href: '/sofa-repair' },
@@ -105,6 +106,7 @@ export const CATEGORY_NAV: readonly NavLink[] = [
   categoryLink('shoe-stands', 'Shoe Stands'),
   categoryLink('temples', 'Temples'),
   categoryLink('mattresses', 'Mattresses'),
+  categoryLink('sofa-beds', 'Sofa Beds'),
   { kind: 'link', label: 'Sofa Repair', href: '/sofa-repair' },
 ];
 

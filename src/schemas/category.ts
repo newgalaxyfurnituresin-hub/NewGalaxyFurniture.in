@@ -69,4 +69,5 @@ export const SEEDED_CATEGORY_SLUGS = [
   'shoe-stands',
   'temples',
   'mattresses',
+  'sofa-beds',
 ] as const;
