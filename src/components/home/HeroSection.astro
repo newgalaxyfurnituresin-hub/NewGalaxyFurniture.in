@@ -191,7 +191,7 @@ const headingLines =
       <figure
         class="ngf-hero-figure ngf-hero-plane"
         data-parallax-plane="1"
-        style={`--plane-depth: 0;${
+        style={`--plane-depth: 0.15;${
           heroSlides[0]?.lqip === undefined ? '' : `background-image:url(${heroSlides[0].lqip});`
         }`}
         data-has-lqip={heroSlides[0]?.lqip === undefined ? 'false' : 'true'}
@@ -203,7 +203,7 @@ const headingLines =
               class="ngf-hero-slide"
               src={slide.src}
               srcset={slide.srcset}
-              sizes={showcase !== null ? '(min-width: 768px) 54vw, 100vw' : slide.sizes}
+              sizes={slide.sizes}
               width={slide.width}
               height={slide.height}
               alt={slide.alt}
@@ -274,7 +274,7 @@ const headingLines =
     {
       /* Plane 2 — the copy, overlaid on the left over the scrim. Never moves under reduced motion. */
     }
-    <div class="ngf-hero-plane ngf-hero-copy" data-parallax-plane="2" style="--plane-depth: 0;">
+    <div class="ngf-hero-plane ngf-hero-copy" data-parallax-plane="2" style="--plane-depth: 0.35;">
       <div class="ngf-hero-copy-inner" data-reveal data-motion-group>
         <p class="ngf-hero-eyebrow">
           {section.eyebrow !== undefined && <span class="ngf-hero-kicker">{section.eyebrow}</span>}
@@ -1456,110 +1456,6 @@ const headingLines =
     }
     .ngf-hero-assurance-sub {
       font-size: 0.875rem;
-    }
-  }
-
-  /* Product photos have their own fitted display area instead of being enlarged wallpaper. */
-  .ngf-hero[data-hero-products] {
-    background-color: var(--color-cream);
-  }
-
-  .ngf-hero[data-hero-products] .ngf-hero-figure {
-    background-image: none !important;
-  }
-
-  .ngf-hero[data-hero-products] .ngf-hero-slide {
-    object-fit: contain;
-    object-position: center;
-  }
-
-  .ngf-hero[data-hero-products] .ngf-hero-scrim {
-    display: none;
-  }
-
-  .ngf-hero[data-hero-products] .ngf-hero-copy :global(.ngf-hero-heading),
-  .ngf-hero[data-hero-products] .ngf-hero-copy :global(.ngf-hero-heading .ngf-line) {
-    color: var(--color-obsidian) !important;
-    text-shadow: none !important;
-  }
-
-  .ngf-hero[data-hero-products] .ngf-hero-panel ~ .ngf-hero-copy .ngf-hero-kicker,
-  .ngf-hero[data-hero-products] .ngf-hero-panel ~ .ngf-hero-copy .ngf-hero-sub,
-  .ngf-hero[data-hero-products] .ngf-hero-panel ~ .ngf-hero-copy .ngf-hero-assurance-label,
-  .ngf-hero[data-hero-products] .ngf-hero-panel ~ .ngf-hero-copy .ngf-hero-assurance-icon {
-    color: var(--color-obsidian);
-    text-shadow: none;
-  }
-
-  .ngf-hero[data-hero-products] .ngf-hero-panel ~ .ngf-hero-copy .ngf-hero-kicker::before {
-    background-color: var(--color-obsidian);
-  }
-
-  .ngf-hero[data-hero-products] .ngf-hero-panel ~ .ngf-hero-copy .ngf-hero-cta-primary {
-    background-color: var(--color-obsidian);
-    color: var(--color-white);
-  }
-
-  .ngf-hero[data-hero-products] .ngf-hero-panel ~ .ngf-hero-copy .ngf-hero-cta-secondary {
-    background-color: transparent;
-    border-color: var(--color-walnut);
-    color: var(--color-obsidian);
-  }
-
-  .ngf-hero[data-hero-products] .ngf-hero-dot::before {
-    background-color: var(--color-walnut);
-  }
-
-  .ngf-hero[data-hero-products] .ngf-hero-dot[data-active='true']::before {
-    background-color: var(--color-obsidian);
-  }
-
-  @media (min-width: 768px) {
-    .ngf-hero[data-hero-products] .ngf-hero-inner {
-      min-height: clamp(32rem, 74vh, 39rem);
-      padding-bottom: 2rem;
-    }
-
-    .ngf-hero[data-hero-products] .ngf-hero-figure {
-      inset: calc(var(--ngf-hero-header-offset) + 1rem) 2rem 3.5rem 46%;
-      border-radius: var(--radius-lg);
-    }
-
-    .ngf-hero[data-hero-products] .ngf-hero-copy {
-      max-width: 42%;
-    }
-
-    .ngf-hero[data-hero-products] .ngf-hero-copy :global(.ngf-hero-heading) {
-      font-size: clamp(2.25rem, 3.4vw, 3.5rem);
-    }
-
-    .ngf-hero[data-hero-products] .ngf-hero-dots {
-      bottom: 0.5rem;
-      right: 23%;
-    }
-  }
-
-  @media (max-width: 767px) {
-    .ngf-hero[data-hero-products] .ngf-hero-panel {
-      min-height: 0;
-      height: clamp(23rem, 95vw, 29rem);
-    }
-
-    .ngf-hero[data-hero-products] .ngf-hero-figure {
-      inset: var(--ngf-hero-header-offset) 1rem 5.5rem;
-    }
-
-    .ngf-hero[data-hero-products] .ngf-hero-eyebrow-mobile {
-      background: none;
-    }
-
-    .ngf-hero[data-hero-products] .ngf-hero-eyebrow-mobile .ngf-hero-kicker {
-      color: var(--color-obsidian);
-      text-shadow: none;
-    }
-
-    .ngf-hero[data-hero-products] .ngf-hero-dots {
-      bottom: 2.5rem;
     }
   }
 </style>
