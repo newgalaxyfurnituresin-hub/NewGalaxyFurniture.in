@@ -107,6 +107,29 @@
       "mime": "image/jpeg",
       "order": 3,
       "width": 1536
+    },
+    {
+      "alt": "Rose Tufted Convertible Sofa Bed — photograph 5",
+      "altSource": "admin",
+      "derivativeFormats": [
+        "webp"
+      ],
+      "derivativeWidths": [
+        320,
+        480,
+        640,
+        960,
+        1280
+      ],
+      "derivativesReady": true,
+      "filename": "05.webp",
+      "height": 1024,
+      "id": "img_cok0bdp73b",
+      "key": "products/p_5qkcvv7wtz/img_cok0bdp73b/original.jpg",
+      "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBACdASoYABAAPqVGnkmmI6MhMAgAwBSJZACdMoMYAEmjAg/mZhlq1TwAAOHcwUdmhurYdC8pygwkCqubaAU4mT4i6hhxyktVdYgRzZjVDtAarQAcEKa13Di/NPUuCZpkhRmnMf+Je1+gvCyKBkScXdLr6f7vxxYYUVKrJS6RhMCdVL72C/CmHNmJdoeBxebfQMyP1d3T5TB0BwDAAA==",
+      "mime": "image/jpeg",
+      "order": 4,
+      "width": 1536
     }
   ],
   "keywords": [
@@ -134,6 +157,6 @@
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-13T08:05:54.602Z",
+  "updatedAt": "2026-12-13T08:06:08.131Z",
   "variants": []
 }
