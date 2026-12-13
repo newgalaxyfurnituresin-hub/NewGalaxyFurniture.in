@@ -191,10 +191,7 @@ const headingLines =
       <figure
         class="ngf-hero-figure ngf-hero-plane"
         data-parallax-plane="1"
-        style={`--plane-depth: 0.15;${
-          heroSlides[0]?.lqip === undefined ? '' : `background-image:url(${heroSlides[0].lqip});`
-        }`}
-        data-has-lqip={heroSlides[0]?.lqip === undefined ? 'false' : 'true'}
+        style="--plane-depth: 0;"
         aria-hidden={isPhoto ? undefined : 'true'}
       >
         {
@@ -656,7 +653,7 @@ const headingLines =
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     object-position: 70% center;
     opacity: 0;
     /* Crossfade by opacity only — transform/opacity are the only animated properties (21.8). */
@@ -1456,6 +1453,95 @@ const headingLines =
     }
     .ngf-hero-assurance-sub {
       font-size: 0.875rem;
+    }
+  }
+  /* Product photography has its own clear space, so text and controls never cover the piece. */
+  .ngf-hero[data-hero-products] .ngf-hero-slide {
+    object-position: center;
+  }
+
+  .ngf-hero[data-hero-products] .ngf-hero-scrim {
+    display: none;
+  }
+
+  .ngf-hero[data-hero-products] .ngf-hero-dot::before {
+    background-color: var(--color-walnut);
+  }
+
+  .ngf-hero[data-hero-products] .ngf-hero-dot[data-active='true']::before {
+    background-color: var(--color-obsidian);
+  }
+
+  .ngf-hero[data-hero-products] .ngf-hero-dot:focus-visible {
+    outline-color: var(--color-obsidian);
+  }
+
+  @media (min-width: 1024px) {
+    .ngf-hero[data-hero-products] {
+      background-color: var(--color-cream);
+    }
+
+    .ngf-hero[data-hero-products] .ngf-hero-inner {
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      grid-template-areas: 'copy photo';
+      gap: clamp(1.5rem, 3vw, 3rem);
+      align-items: center;
+    }
+
+    .ngf-hero[data-hero-products] .ngf-hero-panel {
+      position: relative;
+      inset: auto;
+      grid-area: photo;
+      width: 100%;
+      height: 100%;
+      min-height: clamp(24rem, 40vw, 36rem);
+      aspect-ratio: auto;
+      border-radius: var(--radius-lg);
+    }
+
+    .ngf-hero[data-hero-products] .ngf-hero-figure {
+      inset: 0.5rem 0.5rem 3.5rem;
+    }
+
+    .ngf-hero[data-hero-products] .ngf-hero-copy {
+      grid-area: copy;
+    }
+
+    .ngf-hero[data-hero-products] .ngf-hero-copy-inner {
+      max-width: 100%;
+    }
+
+    .ngf-hero[data-hero-products] .ngf-hero-copy :global(.ngf-hero-heading),
+    .ngf-hero[data-hero-products] .ngf-hero-copy :global(.ngf-hero-heading .ngf-line),
+    .ngf-hero[data-hero-products] .ngf-hero-copy .ngf-hero-kicker,
+    .ngf-hero[data-hero-products] .ngf-hero-copy .ngf-hero-sub,
+    .ngf-hero[data-hero-products] .ngf-hero-copy .ngf-hero-assurances,
+    .ngf-hero[data-hero-products] .ngf-hero-copy .ngf-hero-assurance-label,
+    .ngf-hero[data-hero-products] .ngf-hero-copy .ngf-hero-assurance-icon,
+    .ngf-hero[data-hero-products] .ngf-hero-copy .ngf-hero-cta-secondary {
+      color: var(--color-obsidian) !important;
+      text-shadow: none !important;
+      border-color: var(--color-taupe);
+    }
+
+    .ngf-hero[data-hero-products] .ngf-hero-kicker::before,
+    .ngf-hero[data-hero-products] .ngf-hero-dot::before {
+      background-color: var(--color-walnut);
+    }
+
+    .ngf-hero[data-hero-products] .ngf-hero-copy .ngf-hero-cta-primary {
+      background-color: var(--color-obsidian);
+      color: var(--color-white);
+    }
+  }
+
+  @media (max-width: 1023px) {
+    .ngf-hero[data-hero-products] .ngf-hero-panel {
+      min-height: clamp(24rem, 75vw + 8rem, 34rem);
+    }
+
+    .ngf-hero[data-hero-products] .ngf-hero-figure {
+      inset: calc(var(--ngf-hero-header-offset) + 0.5rem) 0.75rem 6rem;
     }
   }
 </style>

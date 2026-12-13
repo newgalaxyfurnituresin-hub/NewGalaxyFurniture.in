@@ -473,7 +473,9 @@
 .ngf-shop-preview-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
+  background-color: var(--color-cream);
 }
 
 /* Typographic fallback where a category has no photograph (Open Items item 5). */
@@ -1074,7 +1076,9 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
   flex: none;
   width: 40px;
   height: 40px;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
+  background-color: var(--color-cream);
   background-size: cover;
   background-position: center;
 }
@@ -1661,11 +1665,11 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
     box-shadow var(--dur-fast) var(--ease-standard);
 }
 
-/* Product photos set their own frame proportions: full image, no artificial letterbox bands. */
+/* Aligned card frames contain the complete photograph on a plain cream background. */
 .ngf-card-media {
   position: relative;
   overflow: hidden;
-  aspect-ratio: var(--ngf-card-photo-ratio, var(--ngf-card-ratio, 4 / 3));
+  aspect-ratio: 4 / 3;
   flex-shrink: 0;
   background-color: var(--color-cream);
 }
@@ -1677,16 +1681,6 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
 /* The frame matches the source ratio, so contain preserves every edge without empty bands. */
 .ngf-card-media > .ngf-image img {
   object-fit: contain;
-}
-
-/*
- * The LQIP background is painted `cover` on the wrapper, which would stretch to fill the letterbox
- * margins a contained image leaves. Contain it too so the blurred preview sits exactly under the
- * photograph and the surrounding margin stays clean cream.
- */
-.ngf-card-media > .ngf-image[data-has-lqip='true'] {
-  background-size: contain !important;
-  background-repeat: no-repeat;
 }
 
 /*
@@ -1767,7 +1761,7 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
    */
   .ngf-card:hover .ngf-card-media > .ngf-image,
   .ngf-card:focus-within .ngf-card-media > .ngf-image {
-    transform: scale(1.03);
+    transform: none;
   }
 
   .ngf-card:hover .ngf-card-hover,
@@ -2847,7 +2841,9 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
+  background-color: var(--color-cream);
 }
 
 .ngf-pdp-banner-quote {
@@ -2937,7 +2933,9 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
+  background-color: var(--color-cream);
 }
 
 /* Quote section — premium two-column band ---------------------------------- *
@@ -3023,7 +3021,9 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
+  background-color: var(--color-cream);
   border-radius: var(--radius-lg);
 }
 
@@ -3239,7 +3239,7 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
   inset: 0;
   margin: 0;
   background-position: center;
-  background-size: cover;
+  background-color: var(--color-cream);
   opacity: 0;
   visibility: hidden;
   transition: opacity var(--dur-normal) var(--ease-standard);
@@ -3410,7 +3410,9 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
   display: block;
   width: 100%;
   height: 72px;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
+  background-color: var(--color-cream);
 }
 
 .ngf-gallery-thumb[data-current='true'] {
@@ -3534,7 +3536,9 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: center;
+  background-color: var(--color-cream);
 }
 
 .ngf-recent-name {

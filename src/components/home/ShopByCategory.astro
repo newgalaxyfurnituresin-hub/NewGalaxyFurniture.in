@@ -297,7 +297,8 @@ tiles.push({
     inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    object-position: center;
     transition: transform var(--dur-normal) var(--ease-standard);
   }
 
@@ -310,7 +311,7 @@ tiles.push({
 
     .ngf-category-tile:hover .ngf-category-photo,
     .ngf-category-tile:focus-visible .ngf-category-photo {
-      transform: scale(1.05);
+      transform: none;
     }
   }
 
