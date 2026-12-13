@@ -12,7 +12,7 @@
   "dimensions": {
     "display": "Contact us for seating and sleeping dimensions."
   },
-  "discount": null,
+  "discount": 12,
   "featured": false,
   "id": "p_5qkcvv7wtz",
   "images": [
@@ -165,9 +165,9 @@
   "madeToOrder": false,
   "name": "Rose Tufted Convertible Sofa Bed",
   "newArrival": false,
-  "originalPrice": null,
-  "price": null,
-  "priceOnEnquiry": true,
+  "originalPrice": 25000,
+  "price": 21990,
+  "priceOnEnquiry": false,
   "primaryImage": "img_ppy2a1erqd",
   "published": true,
   "relatedProductIds": [],
@@ -180,6 +180,6 @@
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-13T08:14:48.977Z",
+  "updatedAt": "2026-12-13T08:39:03.066Z",
   "variants": []
 }
