@@ -1506,8 +1506,12 @@ const headingLines =
     color: var(--color-obsidian);
   }
 
-  .ngf-hero[data-hero-products] .ngf-hero-dot::after {
+  .ngf-hero[data-hero-products] .ngf-hero-dot::before {
     background-color: var(--color-walnut);
+  }
+
+  .ngf-hero[data-hero-products] .ngf-hero-dot[data-active='true']::before {
+    background-color: var(--color-obsidian);
   }
 
   @media (min-width: 768px) {
