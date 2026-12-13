@@ -3560,3 +3560,16 @@ body[data-mobilenav-open='true'] .ngf-actionbar {
 .ngf-gallery-layer > img {
   padding: clamp(0.5rem, 1.5vw, 1rem);
 }
+
+/* Fix both dimensions so intrinsic portrait/landscape ratios cannot overflow the card. */
+.ngf-card-media > .ngf-image {
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: auto !important;
+}
+
+.ngf-card-hover {
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-color: var(--color-cream);
+}
