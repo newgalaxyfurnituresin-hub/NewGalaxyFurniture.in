@@ -15,7 +15,31 @@
   "discount": null,
   "featured": false,
   "id": "p_5qkcvv7wtz",
-  "images": [],
+  "images": [
+    {
+      "alt": "Rose Tufted Convertible Sofa Bed — photograph 1",
+      "altSource": "admin",
+      "derivativeFormats": [
+        "webp"
+      ],
+      "derivativeWidths": [
+        320,
+        480,
+        640,
+        960,
+        1280
+      ],
+      "derivativesReady": true,
+      "filename": "03.webp",
+      "height": 1024,
+      "id": "img_ppy2a1erqd",
+      "key": "products/p_5qkcvv7wtz/img_ppy2a1erqd/original.jpg",
+      "lqip": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAADQBACdASoYABAAPqVCm0imI6KhMAgAwBSJZACdMoR3AdDE7RHEx3sjEaLCfebycADOPk6bqVBvCBuGJNphEXfo8j9ddANS73y+LJ+dcfTGxv7JPz5Wgu2JzbL1BfGZNdNepK07/almzJYyNF5sHijfA4us9VLw/gCxtw/7dk/T+BGUymTuCT6v75xFw2DcdyBR8P34iAPaWjPI3KqqpcnkBm7wLTNp9lchhZ86I60qDZtRtdrwmqYGDgsjIh9f0DjpPDMFKeJm84AA",
+      "mime": "image/jpeg",
+      "order": 0,
+      "width": 1536
+    }
+  ],
   "keywords": [
     "sofa bed",
     "convertible sofa",
@@ -29,6 +53,7 @@
   "originalPrice": null,
   "price": null,
   "priceOnEnquiry": true,
+  "primaryImage": "img_ppy2a1erqd",
   "published": false,
   "relatedProductIds": [],
   "seoDescription": "Explore this rose tufted convertible sofa bed with folding backrest and tapered dark legs. Price on enquiry at New Galaxy Furniture, Bengaluru.",
@@ -40,6 +65,6 @@
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-13T08:04:42.264Z",
+  "updatedAt": "2026-12-13T08:05:13.734Z",
   "variants": []
 }
