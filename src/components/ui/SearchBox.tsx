@@ -455,6 +455,11 @@ export default function SearchBox({
                     height={40}
                     loading="lazy"
                     decoding="async"
+                    style={
+                      suggestion.thumb.lqip === ''
+                        ? undefined
+                        : { backgroundImage: `url(${suggestion.thumb.lqip})` }
+                    }
                   />
                 )}
                 <span className="ngf-search-option-text">

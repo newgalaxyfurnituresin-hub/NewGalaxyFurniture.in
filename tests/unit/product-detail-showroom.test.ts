@@ -171,8 +171,8 @@ describe('product card motion is CSS-only and reduced-motion-safe (Requirements 
     const gate = '@media (hover: hover) and (min-width: 768px)';
     const gateBlock = SHELL_CSS.slice(SHELL_CSS.indexOf(gate));
     expect(gateBlock).toContain('var(--ngf-card-hover-src)');
-    // Keep the complete furniture in frame when a customer hovers the card.
-    expect(gateBlock).toMatch(/\.ngf-card-media > \.ngf-image\s*\{\s*transform: none/);
+    // The image scale is a hover-only transform, so it too costs nothing on touch.
+    expect(gateBlock).toMatch(/\.ngf-card-media > \.ngf-image\s*\{\s*transform: scale/);
   });
 
   it('only ever reads the second image from inside the hover media query', () => {

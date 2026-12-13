@@ -213,6 +213,9 @@ export default function GalleryBoard({
                     fetchPriority={tile.id === leadTileId ? 'high' : 'auto'}
                     decoding={tile.id === leadTileId ? 'sync' : 'async'}
                     className="ngf-galb-img"
+                    style={
+                      tile.lqip === undefined ? undefined : { backgroundImage: `url(${tile.lqip})` }
+                    }
                   />
                 </span>
 

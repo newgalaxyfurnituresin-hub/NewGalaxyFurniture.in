@@ -207,6 +207,9 @@ export default function HomeGalleryCarousel({
               decoding="async"
               data-active={index === active ? 'true' : 'false'}
               aria-hidden={index === active ? undefined : 'true'}
+              style={
+                image.lqip === undefined ? undefined : { backgroundImage: `url(${image.lqip})` }
+              }
             />
           ))}
         </a>

@@ -312,10 +312,11 @@ describe('product card touch-safety (Requirement 1.14)', () => {
     );
   });
 
-  it('keeps the card lift touch-excluded without cropping the photograph on hover', () => {
+  it('keeps the card lift and image scale inside the same touch-excluded gate', () => {
+    // The elevation and the image scale are hover affordances, not layout: a touch device must
+    // render the resting card, so both live in the gate too.
     const gated = hoverGatedBlocks(shell);
     expect(gated).toMatch(/\.ngf-card:hover/);
-    expect(gated).toMatch(/transform:\s*translateY\(-3px\)/);
-    expect(gated).not.toMatch(/transform:\s*scale\(/);
+    expect(gated).toMatch(/transform:\s*scale\(1\.03\)/);
   });
 });

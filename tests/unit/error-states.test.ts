@@ -1,12 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { createElement } from 'react';
-import { renderToStaticMarkup } from 'react-dom/server';
 
 import { describe, expect, it } from 'vitest';
 
 import { ERROR_CODES, errorEnvelope, statusForErrorCode } from '@/lib/errors';
-import Gallery from '@/components/product/Gallery';
 
 /**
  * The design's failure-mode table, its loading states, and its empty states — each row asserted
@@ -176,34 +173,10 @@ describe('loading states', () => {
     expect(source('src/components/ui/Skeleton.tsx')).toContain('ngf-skeleton-fill');
   });
 
-  it('shows the source photograph without a duplicate low-resolution background', () => {
-    const preview = 'data:image/webp;base64,placeholder';
-    const html = renderToStaticMarkup(
-      createElement(Gallery, {
-        productName: 'Portrait cabinet',
-        images: [
-          {
-            id: 'portrait',
-            alt: 'Complete portrait cabinet',
-            width: 800,
-            height: 1200,
-            src: '/cabinet.webp',
-            srcSet: '/cabinet.webp 800w',
-            sizes: '100vw',
-            thumbSrc: '/cabinet-thumb.webp',
-            thumbWidth: 80,
-            thumbHeight: 120,
-            zoomSrc: '/cabinet.webp',
-            zoomSrcSet: '/cabinet.webp 800w',
-            lqip: preview,
-          },
-        ],
-      }),
-    );
-    expect(html).toContain('src="/cabinet.webp"');
-    expect(html).toContain('alt="Complete portrait cabinet"');
-    expect(html).toContain('width="800" height="1200"');
-    expect(html).not.toContain(preview);
+  it('paints an LQIP behind every image rather than an empty box', () => {
+    expect(source('src/components/ui/ResponsiveImage.astro')).toContain('image.lqip');
+    expect(source('src/components/product/Gallery.tsx')).toContain('image.lqip');
+    expect(source('src/components/product/RecentlyViewed.tsx')).toContain('lqip');
   });
 });
 

@@ -136,7 +136,12 @@ const hoverSrc =
   data-slug={product.slug}
   style={hoverSrc === null ? undefined : `--ngf-card-hover-src: url(${hoverSrc});`}
 >
-  <div class="ngf-card-media">
+  <div
+    class="ngf-card-media"
+    style={primary === null
+      ? undefined
+      : `--ngf-card-photo-ratio: ${primary.width} / ${primary.height};`}
+  >
     {
       primary === null ? (
         <p class="ngf-card-placeholder">Photograph coming soon — {name}</p>

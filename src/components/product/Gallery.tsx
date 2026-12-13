@@ -257,6 +257,7 @@ export default function Gallery({
             data-current={index === state.index ? 'true' : 'false'}
             data-failed={state.failed.has(index) ? 'true' : 'false'}
             aria-hidden={index === state.index ? undefined : 'true'}
+            style={image.lqip === undefined ? undefined : { backgroundImage: `url(${image.lqip})` }}
           >
             <img
               src={image.src}

@@ -77,7 +77,14 @@ export default function RecentlyViewed({
         {shown.map((entry) => (
           <li key={entry.slug}>
             <a href={entry.card.href} className="ngf-recent-card">
-              <span className="ngf-recent-media">
+              <span
+                className="ngf-recent-media"
+                style={
+                  entry.card.lqip === undefined
+                    ? undefined
+                    : { backgroundImage: `url(${entry.card.lqip})` }
+                }
+              >
                 {entry.card.thumb === undefined ? null : (
                   <img
                     src={entry.card.thumb}

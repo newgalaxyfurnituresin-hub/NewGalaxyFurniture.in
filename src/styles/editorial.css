@@ -368,8 +368,6 @@
 
 .ngf-galb-tile {
   position: relative;
-  display: flex;
-  flex-direction: column;
   height: 100%;
   overflow: hidden;
   border-radius: var(--radius-xl);
@@ -384,9 +382,7 @@
 .ngf-galb-frame {
   display: block;
   width: 100%;
-  height: auto;
-  flex: 1;
-  min-height: 0;
+  height: 100%;
   aspect-ratio: 4 / 3;
 }
 
@@ -398,9 +394,7 @@
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  object-position: center;
-  background-color: var(--color-cream);
+  object-fit: cover;
   background-size: cover;
   background-position: center;
   transition: transform var(--dur-reveal) var(--ease-entrance);
@@ -416,15 +410,15 @@
 
   :where(:not([data-motion='off'])) .ngf-galb-tile:hover .ngf-galb-img,
   :where(:not([data-motion='off'])) .ngf-galb-tile:focus-within .ngf-galb-img {
-    transform: none;
+    transform: scale(1.05);
   }
 }
 
 /* Caption overlay: an icon + title + subtitle on a soft dark gradient chip. */
 .ngf-galb-caption {
-  position: relative;
-  align-self: flex-start;
-  margin: 0.75rem;
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
   z-index: 2;
   display: inline-flex;
   align-items: center;
