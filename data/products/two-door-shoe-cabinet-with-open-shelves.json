@@ -9,9 +9,9 @@
   "currency": "INR",
   "customization": "Ask our team about available size and finish options before ordering.",
   "deliveryInformation": "Delivery across Karnataka. Delivery charges apply; contact us to confirm availability, charges and delivery timing for your location.",
-  "description": "Keep your entryway organised with this two-door shoe cabinet in a light oak-look finish with black trim, black handles with gold-tone ends, and a key lock. The pictured cabinet combines enclosed shoe storage with a separate open shelf column and a shallow tray-style top.\n\nAvailable sizes and prices:\n2 ft — ₹4,000\n3 ft — ₹5,200\n4 ft — ₹6,500\n\nEnquire to order. Contact New Galaxy Furniture to confirm your chosen size, availability, construction material, full dimensions and delivery charges before placing an order. Shelf layout and proportions may vary by size; confirm the configuration for your selected option.\n\nShoes, plants, lighting and other styling accessories are not included. Some gallery views are AI-generated visualisations based on the supplied product images; confirm finish and construction with our team.",
+  "description": "Keep your entryway organised with this two-door shoe cabinet in a light oak-look finish with black trim, black handles with gold-tone ends, and a key lock. The pictured cabinet combines enclosed shoe storage with a separate open shelf column and a shallow tray-style top.\n\nAvailable sizes and prices:\n2 × 2 ft — ₹3,500\n2 × 3 ft — ₹5,000\n2 × 4 ft — ₹6,000\n\nEnquire to order. Contact New Galaxy Furniture to confirm your chosen size, availability, construction material, full dimensions and delivery charges before placing an order. Shelf layout and proportions may vary by size; confirm the configuration for your selected option.\n\nShoes, plants, lighting and other styling accessories are not included. Some gallery views are AI-generated visualisations based on the supplied product images; confirm finish and construction with our team.",
   "dimensions": {
-    "display": "Available in 2 ft, 3 ft and 4 ft sizes. Contact us to confirm full dimensions."
+    "display": "Available in 2 × 2 ft, 2 × 3 ft and 2 × 4 ft sizes. Contact us to confirm depth and full dimensions."
   },
   "discount": null,
   "featured": false,
@@ -281,36 +281,36 @@
   "name": "Two-Door Shoe Cabinet with Open Shelves",
   "newArrival": false,
   "originalPrice": null,
-  "price": 4000,
+  "price": 3500,
   "priceOnEnquiry": false,
   "primaryImage": "img_6hi2g781ib",
   "published": true,
   "relatedProductIds": [],
-  "seoDescription": "Light oak-look two-door shoe cabinet in 2 ft, 3 ft and 4 ft sizes from ₹4,000. Enquire to order from New Galaxy Furniture, Bengaluru.",
+  "seoDescription": "Light oak-look two-door shoe cabinet in 2 × 2 ft, 2 × 3 ft and 2 × 4 ft sizes from ₹3,500. Enquire to order from New Galaxy Furniture, Bengaluru.",
   "seoTitle": "Two-Door Shoe Cabinet | New Galaxy Furniture",
-  "shortDescription": "Light oak-look two-door shoe cabinet with black trim, open shelves and a key lock. 2 ft: ₹4,000; 3 ft: ₹5,200; 4 ft: ₹6,500. Enquire to order.",
-  "size": "2 ft / 3 ft / 4 ft",
+  "shortDescription": "Light oak-look two-door shoe cabinet with black trim, open shelves and a key lock. 2 × 2 ft: ₹3,500; 2 × 3 ft: ₹5,000; 2 × 4 ft: ₹6,000. Enquire to order.",
+  "size": "2 × 2 ft / 2 × 3 ft / 2 × 4 ft",
   "sku": "NGF-SHO-6J5GF1",
   "slug": "two-door-shoe-cabinet-with-open-shelves",
   "status": "PUBLISHED",
   "stockStatus": "IN_STOCK",
   "tags": [],
   "trending": false,
-  "updatedAt": "2026-12-12T19:51:58.250Z",
+  "updatedAt": "2026-12-13T07:51:23.064Z",
   "variants": [
     {
       "id": "var_27255f1b2798",
-      "label": "2 ft",
+      "label": "2 × 2 ft",
       "priceDelta": 0
     },
     {
       "id": "var_9e352613eab9",
-      "label": "3 ft",
-      "priceDelta": 1200
+      "label": "2 × 3 ft",
+      "priceDelta": 1500
     },
     {
       "id": "var_a65abf261816",
-      "label": "4 ft",
+      "label": "2 × 4 ft",
       "priceDelta": 2500
     }
   ]
