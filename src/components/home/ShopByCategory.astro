@@ -24,7 +24,6 @@
  * Requirements: 1.16, 7.1, 9.7.
  */
 import SectionHeader from '@/components/home/SectionHeader.astro';
-import { getCatalogue } from '@/lib/content/catalogue';
 import type { CategoryIllustrationValue } from '@/schemas/category';
 import type { HomepageSection } from '@/schemas/homepage';
 
@@ -66,19 +65,16 @@ const tiles = REFERENCE_TILES.filter((tile) => published.has(tile.slug)).map((ti
   img480: `/categories/${tile.slug}/card-480.webp`,
   img768: `/categories/${tile.slug}/card-768.webp`,
 }));
-if (
-  published.has('sofa-beds') &&
-  (await getCatalogue()).some((product) => product.id === 'p_5qkcvv7wtz')
-)
+if (published.has('sofa-beds'))
   tiles.push({
     slug: 'sofa-beds',
     name: 'Sofa Beds',
     subtitle: 'Seating that becomes a sleeping space',
     href: '/collection/sofa-beds',
-    img320: '/img/products/p_5qkcvv7wtz/img_ppy2a1erqd/320.webp',
-    img384: '/img/products/p_5qkcvv7wtz/img_ppy2a1erqd/480.webp',
-    img480: '/img/products/p_5qkcvv7wtz/img_ppy2a1erqd/480.webp',
-    img768: '/img/products/p_5qkcvv7wtz/img_ppy2a1erqd/960.webp',
+    img320: '/categories/sofa-beds/card-320.webp',
+    img384: '/categories/sofa-beds/card-384.webp',
+    img480: '/categories/sofa-beds/card-480.webp',
+    img768: '/categories/sofa-beds/card-768.webp',
   });
 if (published.has('mattresses'))
   tiles.push({
@@ -150,11 +146,13 @@ tiles.push({
                   width={768}
                   height={512}
                   alt={
-                    tile.slug === 'mattresses'
-                      ? 'Illustrative bedroom inspiration for mattress enquiries'
-                      : tile.slug === 'sofa-repair'
-                        ? 'Sofa upholstery inspiration, not a before-and-after project'
-                        : tile.name
+                    tile.slug === 'sofa-beds'
+                      ? 'Illustrative sofa bed in a warm neutral living room'
+                      : tile.slug === 'mattresses'
+                        ? 'Illustrative bedroom inspiration for mattress enquiries'
+                        : tile.slug === 'sofa-repair'
+                          ? 'Sofa upholstery inspiration, not a before-and-after project'
+                          : tile.name
                   }
                   loading="lazy"
                   decoding="async"
