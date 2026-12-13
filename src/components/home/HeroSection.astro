@@ -849,14 +849,14 @@ const headingLines =
   }
 
   /*
-   * Slide 2 — the heading is black, while the rest of the slide-2 copy stays brightest white. The
+   * Slide 2 — all text over the photograph stays white. The
    * panel's `data-hero-active` flips to "1"; the copy follows the panel as a sibling. The transition
    * on `color` / `text-shadow` animates the swap.
    */
   .ngf-hero-panel[data-hero-active='1'] ~ .ngf-hero-copy :global(.ngf-hero-heading),
   .ngf-hero-panel[data-hero-active='1'] ~ .ngf-hero-copy :global(.ngf-hero-heading .ngf-line) {
-    color: var(--color-obsidian) !important;
-    text-shadow: 0 1px 16px rgb(250 248 244 / 0.55);
+    color: #ffffff !important;
+    text-shadow: 0 1px 16px rgb(28 26 24 / 0.55);
   }
 
   /* ------------------------------------------------------------------ *
@@ -868,26 +868,26 @@ const headingLines =
    * brighter second photograph.
    * ------------------------------------------------------------------ */
 
-  /* Eyebrow ("Manufacturer & showroom") — black on slide 2, with a light halo for legibility over
+  /* Eyebrow ("Manufacturer & showroom") — white on slide 2, with a dark halo for legibility over
      the photograph. */
   .ngf-hero-panel[data-hero-active='1'] ~ .ngf-hero-copy .ngf-hero-kicker {
-    color: var(--color-obsidian);
-    text-shadow: 0 1px 16px rgb(250 248 244 / 0.55);
+    color: #ffffff;
+    text-shadow: 0 1px 16px rgb(28 26 24 / 0.55);
   }
 
   .ngf-hero-panel[data-hero-active='1'] ~ .ngf-hero-copy .ngf-hero-kicker::before {
-    background-color: color-mix(in srgb, var(--color-obsidian) 70%, transparent);
+    background-color: color-mix(in srgb, #ffffff 70%, transparent);
   }
 
-  /* Sub-paragraph — black on slide 2, with a light halo. */
+  /* Sub-paragraph — white on slide 2, with a dark halo. */
   .ngf-hero-panel[data-hero-active='1'] ~ .ngf-hero-copy .ngf-hero-sub {
-    color: var(--color-obsidian);
-    text-shadow: 0 1px 16px rgb(250 248 244 / 0.55);
+    color: #ffffff;
+    text-shadow: 0 1px 16px rgb(28 26 24 / 0.55);
   }
 
   /* Primary CTA — an obsidian pill with brightest-white text so the label is white too. */
   .ngf-hero-panel[data-hero-active='1'] ~ .ngf-hero-copy .ngf-hero-cta-primary {
-    background-color: var(--color-obsidian);
+    background-color: #ffffff;
     color: #ffffff;
   }
 
@@ -1257,16 +1257,16 @@ const headingLines =
      * light one and the text-shadow for a light halo, so black stays legible over the image.
      */
     .ngf-hero-panel[data-hero-active='1'] .ngf-hero-eyebrow-mobile {
-      background: linear-gradient(to top, rgb(250 248 244 / 0.75), transparent);
+      background: linear-gradient(to top, rgb(28 26 24 / 0.55), transparent);
     }
 
     .ngf-hero-panel[data-hero-active='1'] .ngf-hero-eyebrow-mobile .ngf-hero-kicker {
-      color: var(--color-obsidian);
-      text-shadow: 0 1px 10px rgb(250 248 244 / 0.6);
+      color: #ffffff;
+      text-shadow: 0 1px 10px rgb(28 26 24 / 0.5);
     }
 
     .ngf-hero-panel[data-hero-active='1'] .ngf-hero-eyebrow-mobile .ngf-hero-kicker::before {
-      background-color: color-mix(in srgb, var(--color-obsidian) 70%, transparent);
+      background-color: color-mix(in srgb, #ffffff 70%, transparent);
     }
 
     .ngf-hero-eyebrow-mobile .ngf-hero-kicker::before {
